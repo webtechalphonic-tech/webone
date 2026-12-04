@@ -1,4 +1,5 @@
 # Hotel React frontend
+Author Pradeep Prajapati
 
 This React + Vite website reads its editable content from the separate
 WordPress installation in `../wordpress`. The visual layout stays in React;
