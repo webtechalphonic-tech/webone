@@ -1,0 +1,272 @@
+.contact-banner {
+  background-image: url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=2000&q=85");
+}
+
+.contact-layout {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 36px;
+  align-items: start;
+  margin-top: -54px;
+  padding-bottom: 132px;
+}
+
+/* Dark Obsidian-Emerald Concierge Card */
+.contact-aside {
+  padding: 46px 40px;
+  background: var(--forest);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  color: #f5f1e8;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-aside .eyebrow {
+  color: var(--gold-soft);
+}
+
+.contact-aside h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 300;
+  line-height: 1.12;
+  color: #fff;
+}
+
+.contact-aside > p {
+  margin: 18px 0 0;
+  color: rgba(245, 241, 232, 0.78);
+  font-size: 14.5px;
+  line-height: 1.85;
+}
+
+.contact-aside__details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(245, 241, 232, 0.14);
+}
+
+.contact-aside__details div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-aside__details span {
+  color: var(--gold-soft);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+}
+
+.contact-aside__details strong,
+.contact-aside__details a {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 400;
+  color: #fff;
+  transition: color 200ms ease;
+}
+
+.contact-aside__details a:hover {
+  color: var(--gold-soft);
+}
+
+.contact-aside__note {
+  margin-top: 34px;
+  padding: 20px 22px;
+  border-left: 2px solid var(--gold);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.contact-aside__note > span {
+  color: var(--gold-soft);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+}
+
+.contact-aside__note p {
+  margin: 9px 0 0;
+  color: rgba(245, 241, 232, 0.72);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Elevated Ivory Reservation Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 46px 48px;
+  background: var(--paper-light);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-form__header {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-form__header .eyebrow {
+  margin-bottom: 8px;
+}
+
+.contact-form__header h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.contact-form__honeypot {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.contact-form__submit button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: var(--forest);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 15px;
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 14.5px;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+  transition:
+    border-color 200ms ease,
+    background 200ms ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--gold);
+  background: var(--paper-light);
+  outline: none;
+}
+
+.contact-form textarea {
+  min-height: 136px;
+  resize: vertical;
+}
+
+.contact-form__submit {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding-top: 8px;
+}
+
+.contact-form__submit p {
+  max-width: 320px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+
+.contact-form__submit .button {
+  flex: 0 0 auto;
+}
+
+.contact-form__status {
+  margin: 0;
+  padding: 16px 18px;
+  border-left: 3px solid var(--gold);
+  background: var(--paper-tint);
+  color: var(--forest);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+
+.contact-form__status.is-error {
+  border-left-color: #a94a3d;
+  background: #f5e8e4;
+  color: #752f26;
+}
+
+.contact-map {
+  padding-bottom: 112px;
+}
+
+.contact-map__frame {
+  height: clamp(320px, 42vw, 460px);
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--gold);
+  overflow: hidden;
+  background: var(--paper-tint);
+  box-shadow: var(--shadow-card);
+}
+
+.contact-map__frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    margin-top: 32px;
+    padding-bottom: 84px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-aside,
+  .contact-form {
+    padding: 28px 22px;
+  }
+
+  .contact-form__row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact-form__submit {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

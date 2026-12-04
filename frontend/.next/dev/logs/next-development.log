@@ -1,0 +1,7 @@
+{"timestamp":"00:00:04.170","source":"Server","level":"LOG","message":"- Cache Components enabled"}
+{"timestamp":"00:00:04.170","source":"Server","level":"LOG","message":"- Partial Prefetching enabled"}
+{"timestamp":"00:00:04.171","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:23.731","source":"Server","level":"LOG","message":"○ Compiling / ..."}
+{"timestamp":"00:00:26.692","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:37.040","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:52.449","source":"Server","level":"ERROR","message":"⨯ Error: WORDPRESS_API_URL is not set. Copy .env.example to .env.local and set the WordPress REST API URL."}

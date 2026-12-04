@@ -1,0 +1,10 @@
+
+# WordPress configuration
+/wordpress/wp-config.php
+
+# Environment files
+.env
+.env.*
+
+# Dependencies
+node_modules/

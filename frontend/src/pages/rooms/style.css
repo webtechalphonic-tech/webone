@@ -1,0 +1,311 @@
+.rooms-banner {
+  background-image: url("https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=2000&q=85");
+}
+
+.rooms-collection {
+  padding-top: 100px;
+  padding-bottom: 132px;
+}
+
+.rooms-collection__heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.rooms-collection__heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.rooms-collection__heading .section-heading {
+  font-size: clamp(40px, 5vw, 66px);
+}
+
+.rooms-collection__count {
+  padding-bottom: 10px;
+  color: var(--gold);
+  font-family: var(--display);
+  font-size: 10.5px;
+  letter-spacing: 0.22em;
+}
+
+.rooms-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 38px 0 46px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.rooms-filters button {
+  min-height: 42px;
+  padding: 0 22px;
+  border: 1px solid var(--line-strong);
+  background: var(--paper-light);
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition:
+    background 240ms var(--ease-luxury),
+    border-color 240ms var(--ease-luxury),
+    color 240ms var(--ease-luxury);
+}
+
+.rooms-filters button:hover,
+.rooms-filters button.is-active {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--gold-soft);
+}
+
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 44px 34px;
+}
+
+.rooms-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper-light);
+  border: 1px solid var(--line);
+  transition:
+    transform 360ms var(--ease-luxury),
+    box-shadow 360ms var(--ease-luxury),
+    border-color 260ms ease;
+}
+
+.rooms-card:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+  box-shadow: var(--shadow-card);
+}
+
+.rooms-card__image {
+  position: relative;
+  display: block;
+  height: clamp(300px, 34vw, 440px);
+  overflow: hidden;
+  background: var(--paper-tint);
+}
+
+.rooms-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 850ms var(--ease-luxury);
+}
+
+.rooms-card__image:hover img {
+  transform: scale(1.06);
+}
+
+.rooms-card__num,
+.rooms-card__arrow {
+  position: absolute;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  background: rgba(9, 22, 18, 0.8);
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
+  color: var(--gold-soft);
+  font-family: var(--display);
+  font-size: 11px;
+  transition:
+    background 240ms ease,
+    color 240ms ease,
+    transform 240ms var(--ease-luxury);
+}
+
+.rooms-card__num {
+  top: 16px;
+  left: 16px;
+}
+
+.rooms-card__price {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 9px 15px;
+  background: rgba(9, 22, 18, 0.85);
+  border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.rooms-card__price strong {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--gold-soft);
+  line-height: 1;
+}
+
+.rooms-card__price em {
+  margin-top: 3px;
+  font-style: normal;
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  color: rgba(245, 241, 232, 0.74);
+  text-transform: uppercase;
+}
+
+.rooms-card__photos {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 6px 12px;
+  background: rgba(9, 22, 18, 0.78);
+  color: rgba(245, 241, 232, 0.88);
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.rooms-card__arrow {
+  right: 16px;
+  bottom: 16px;
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
+.rooms-card__image:hover .rooms-card__arrow {
+  background: var(--gold);
+  color: var(--forest-dark);
+  transform: translateX(3px);
+}
+
+.rooms-card__details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 28px 30px 32px;
+}
+
+.rooms-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.rooms-card h2 {
+  margin: 16px 0 10px;
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.rooms-card h2 a {
+  transition: color 200ms ease;
+}
+
+.rooms-card h2 a:hover {
+  color: var(--forest);
+}
+
+.rooms-card__details > p {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.85;
+}
+
+.rooms-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.rooms-card__tags span {
+  padding: 5px 11px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.rooms-card__actions {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.rooms-card__btn {
+  min-height: 40px;
+  padding: 0 20px;
+  font-size: 10px;
+}
+
+.rooms-collection__note {
+  margin: 84px 0 0;
+  padding: 32px 0 0;
+  border-top: 1px solid var(--line-strong);
+  color: var(--muted);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  text-align: center;
+}
+
+.rooms-empty {
+  padding: 52px 24px;
+  background: var(--paper-tint);
+  border: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+@media (max-width: 820px) {
+  .rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 780px) {
+  .rooms-collection {
+    padding-top: 68px;
+    padding-bottom: 84px;
+  }
+
+  .rooms-collection__heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .rooms-card__details {
+    padding: 22px 20px 26px;
+  }
+
+  .rooms-card h2 {
+    font-size: 30px;
+  }
+}

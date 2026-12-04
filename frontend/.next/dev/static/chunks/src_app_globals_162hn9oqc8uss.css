@@ -1,0 +1,162 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+:root {
+  --lightningcss-light: initial;
+  --lightningcss-dark: ;
+  color-scheme: light;
+  --color-background: #f7f5f0;
+  --color-surface: #fff;
+  --color-text: #24231f;
+  --color-muted: #69675f;
+  --color-accent: #38564a;
+  --color-border: #dedbd2;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-background);
+  min-height: 100vh;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  flex-direction: column;
+  line-height: 1.6;
+  display: flex;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header, .site-footer {
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem clamp(1.25rem, 6vw, 5rem);
+  display: flex;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.site-header nav, .actions {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  display: flex;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.page-shell {
+  flex: 1;
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 9vw, 7rem) clamp(1.25rem, 6vw, 5rem);
+}
+
+.hero {
+  max-width: 48rem;
+}
+
+.eyebrow {
+  color: var(--color-accent);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+h1 {
+  margin: .5rem 0 1.25rem;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.05;
+}
+
+h2 {
+  line-height: 1.2;
+}
+
+.hero-copy, .setup-note p, .muted {
+  color: var(--color-muted);
+}
+
+.hero-copy {
+  max-width: 40rem;
+  font-size: 1.125rem;
+}
+
+.actions {
+  margin-top: 2rem;
+}
+
+.button {
+  border: 1px solid var(--color-accent);
+  border-radius: .25rem;
+  padding: .75rem 1rem;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.button-primary {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.button-secondary {
+  color: var(--color-accent);
+}
+
+.setup-note, .room-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: .5rem;
+  margin-top: 3rem;
+  padding: 1.5rem;
+}
+
+.room-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+  display: grid;
+}
+
+.room-card {
+  margin: 0;
+}
+
+.room-card h2 {
+  margin-top: 0;
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  color: var(--color-muted);
+  text-align: center;
+  justify-content: center;
+  font-size: .9rem;
+}
+
+@media (max-width: 36rem) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+  }
+}
+
+/*# sourceMappingURL=src_app_globals_162hn9oqc8uss.css.map*/

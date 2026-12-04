@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/contact/page.tsx"],"sourcesContent":["import Link from \"next/link\";\r\n\r\nexport default function ContactPage() {\r\n  return (\r\n    <main className=\"page-shell\">\r\n      <p className=\"eyebrow\">Get in touch</p>\r\n      <h1>Room enquiry</h1>\r\n      <p className=\"hero-copy\">\r\n        The enquiry form will be connected to WordPress so the hotel team can\r\n        review and respond to requests. It will not take payments or confirm a\r\n        booking automatically.\r\n      </p>\r\n      <p className=\"setup-note\">\r\n        The form fields and email notification details need to be agreed before\r\n        the enquiry form is implemented.\r\n      </p>\r\n      <p>\r\n        <Link className=\"button button-secondary\" href=\"/rooms\">\r\n          Browse rooms\r\n        </Link>\r\n      </p>\r\n    </main>\r\n  );\r\n}\r\n"],"names":["ContactPage","className","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,CAAKC,UAAU,uBACd,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,mBAAU,iBACvB,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,UAAG,iBACJ,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,qBAAY,wKAKzB,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,sBAAa,6GAI1B,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UACC,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAI,CAAA,CAACA,UAAU,0BAA0BC,KAAK,kBAAS,qBAMhE"}},
+    {"offset": {"line": 0, "column": 755}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 779}, "map": {"version":3,"sources":["../../../../src/app/favicon.ico.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 48, height: 48 }\n"],"names":["src","width","height"],"mappings":"MACe,CAAEA,IADjB,AACiBA,EADjB,CAAA,CAAA,OACiBA,OAAG,CAAEC,MAAO,GAAIC,OAAQ,EAAG"}},
+    {"offset": {"line": 0, "column": 850}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 857}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1001}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 1008}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1035}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 1042}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 1141}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}
